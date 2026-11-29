@@ -1,0 +1,11 @@
+Biblioteca XP — Versão 1.0.0.2026
+Copyright © 2026 Philipe Sampaio Lima. Todos os direitos reservados.
+Organização: Método Consultoria — Engenharia de Software, Dados & Estatística
+Site: https://portal.mconsult.ia.br/ | E-mail: ph465drive@gmail.com | WhatsApp: +55 (98) 98250-6920
+
+TERMOS DE USO E AUTONOMIA DIGITAL:
+1. Este software é propriedade intelectual de Philipe Sampaio Lima.
+2. O usuário mantém propriedade integral e perpétua sobre todos os arquivos,
+   bancos de dados SQLite, fichamentos e backups armazenados localmente.
+3. Componentes de terceiros incorporados seguem suas respectivas licenças
+   (PSF License para Python, AGPL/OSS para PyMuPDF, MIT para openpyxl e python-docx).

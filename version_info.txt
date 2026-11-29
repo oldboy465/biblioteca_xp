@@ -1,0 +1,53 @@
+# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 2026),
+    prodvers=(1, 0, 0, 2026),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+      StringTable(
+        u'041604B0',
+        [StringStruct(u'CompanyName', u'Método Consultoria — Engenharia de Software, Dados & Estatística'),
+        StringStruct(u'FileDescription', u'Biblioteca XP - Sistema Offline de Catalogação Autônoma e Gestão de Acervo'),
+        StringStruct(u'FileVersion', u'1.0.0.2026'),
+        StringStruct(u'InternalName', u'biblioteca_xp'),
+        StringStruct(u'LegalCopyright', u'Copyright © 2026 Philipe Sampaio Lima. Todos os direitos reservados.'),
+        StringStruct(u'LegalTrademarks', u'Método Consultoria - Suíte XP Classic'),
+        StringStruct(u'OriginalFilename', u'biblioteca_xp.exe'),
+        StringStruct(u'ProductName', u'Biblioteca XP'),
+        StringStruct(u'ProductVersion', u'1.0.0.2026'),
+        StringStruct(u'Comments', u'Aplicativo desktop portátil 100% offline com indexação SQLite FTS5'),
+        StringStruct(u'SpecialBuild', u'Release Offline Portátil'),
+        StringStruct(u'PrivateBuild', u'Build 2026-11-29'),
+        StringStruct(u'Author', u'Philipe Sampaio Lima'),
+        StringStruct(u'Developer', u'Philipe Sampaio Lima'),
+        StringStruct(u'Publisher', u'Método Consultoria — Engenharia de Software, Dados & Estatística'),
+        StringStruct(u'Department', u'Engenharia de Software, Dados & Estatística'),
+        StringStruct(u'Contact', u'+55 (98) 98250-6920'),
+        StringStruct(u'SupportEmail', u'ph465drive@gmail.com'),
+        StringStruct(u'Website', u'https://portal.mconsult.ia.br/'),
+        StringStruct(u'SupportURL', u'https://portal.mconsult.ia.br/'),
+        StringStruct(u'GitHub', u'https://github.com/oldboy465'),
+        StringStruct(u'Location', u'São Luís, Maranhão, Brasil'),
+        StringStruct(u'Category', u'Gestão Documental & Preservação Digital'),
+        StringStruct(u'Architecture', u'x64'),
+        StringStruct(u'Compiler', u'Python 3.12 + PyInstaller'),
+        StringStruct(u'License', u'Proprietária - Uso Autorizado'),
+        StringStruct(u'BuildDate', u'2026-11-29'),
+        StringStruct(u'BuildNumber', u'2026.1'),
+        StringStruct(u'ReleaseChannel', u'Stable'),
+        StringStruct(u'ProjectCode', u'MC-XP-BIB-2026'),
+        StringStruct(u'OriginalProject', u'Suíte XP Classic'),
+        StringStruct(u'DocumentationURL', u'https://portal.mconsult.ia.br/')])
+      ]),
+    VarFileInfo([VarStruct(u'Translation', [1046, 1200])])
+  ]
+)

@@ -1,0 +1,23 @@
+﻿# Acervo pessoal, banco de dados, backups, logs e exportacoes
+Data/
+Backups/
+Exports/
+Logs/
+Config/
+*.db
+*.db-wal
+*.db-shm
+
+# Arquivos locais auxiliares e relatorios de estrutura
+ajuste*.py
+estrutura_*.txt
+Listador de Estruturas.bat
+
+# Build e ambiente Python
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+.venv/
+venv/

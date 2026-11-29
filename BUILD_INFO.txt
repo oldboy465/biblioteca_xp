@@ -1,0 +1,6 @@
+BUILD_INFO — Biblioteca XP
+Versão: 1.0.0.2026
+Data de Geração: 2026-11-29 15:20:54
+Desenvolvedor: Philipe Sampaio Lima
+Organização: Método Consultoria — Engenharia de Software, Dados & Estatística
+Artefatos: version_info.txt, app.manifest, requirements.txt, sbom_cyclonedx.json

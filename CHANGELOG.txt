@@ -1,0 +1,8 @@
+HISTÓRICO DE VERSÕES — Biblioteca XP
+
+[1.0.0.2026] - 2026-11-29
+- Lançamento inicial da Suíte XP Classic.
+- Classificador autônomo offline em 6 categorias estruturais.
+- Deduplicação via SHA-256 e persistência SQLite com índice FTS5.
+- Gerador de referência ABNT NBR 6023, editor de fichamentos e exportação XLSX/BibTeX.
+- Sistema de backup íntegro com manifesto SHA256SUMS.txt.
